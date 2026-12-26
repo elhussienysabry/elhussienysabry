@@ -2,7 +2,7 @@
 
 **Junior Data Engineer**
 
-I build tested data pipelines and analytics workflows with Python, SQL, and modern data tooling. I care about data quality, reproducible engineering, and reliable data systems that support better business decisions.
+build tested data pipelines and analytics workflows with Python, SQL, and modern data tooling. I care about data quality, reproducible engineering, and reliable data systems that support better business decisions.
 
 ## Tech Stack
 
